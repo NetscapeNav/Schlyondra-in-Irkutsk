@@ -1,0 +1,44 @@
+name: Booking request
+description: Request a time between December 30, 2026 and January 9, 2027 (Irkutsk time).
+title: "Booking request: "
+labels: ["Requested"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name or preferred name
+      description: This request is public. Do not include private contact details.
+      placeholder: Name
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Requested date
+      description: Use YYYY-MM-DD, from 2026-12-30 through 2027-01-09 inclusive.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: start-time
+    attributes:
+      label: Requested start time (Irkutsk time)
+      description: Use 24-hour HH:MM. Any hour can be requested; availability is confirmed manually.
+      placeholder: HH:MM (Asia/Irkutsk, UTC+08:00)
+    validations:
+      required: true
+  - type: input
+    id: duration
+    attributes:
+      label: Requested duration
+      description: Specify any duration, for example 30 minutes or 2 hours.
+      placeholder: Duration
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional notes
+      description: Keep in mind that this issue is public. Do not include private or sensitive information.
+    validations:
+      required: false
