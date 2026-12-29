@@ -10,4 +10,4 @@ Public booking requests for **December 30, 2026 through January 9, 2027**, in Ir
 
 Booking issues and the details you include are public. Do not include private contact details or other sensitive information.
 
-Requests are tracked in this repository's Issues; a GitHub Projects board could not be created with the current session permissions.
+Requests are tracked in this repository's Issues using the **Requested**, **Confirmed**, **Declined**, and **Completed** labels.
